@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+    <section>
+        <nav class="extra-navbar">
+            <div class="about-navbar">
+                <p class="p-black">Toshkent</p>
+                <p class="p-black">Topshirish punktlari</p>
+            </div>
+            <div class="about2-navbar">
+                <p class="p-blueviolet">Sotuvchi bo'lish</p>
+                <p class="p-blueviolet">Topshirish punktini ochish</p>
+                <p class="p-grey">Savol-javob</p>
+                <p class="p-grey">Buyurtmalarim</p>
+                <p class="p-black">O'zbekcha</p>
+            </div>
+        </nav>
+        <nav class="main-navbar">
+            <div>
+                <img src="./rasmlar/Link → SVG.png" alt="">
+                <button class="category"><span class="material-symbols-outlined">menu</span>Katalog</button>
+                <div class="search-input">
+                    <input class="searchh" type="text" placeholder="Mahsulotlar va turkumlarni izlash">
+                    <button onclick="search()" class="search-btn"><span class="material-symbols-outlined">search</span></button>
+
+                </div>
+                <p><span class="material-symbols-outlined">person</span>Kirish</p>
+                <p><span class="material-symbols-outlined">favorite</span>Sralangan</p>
+                <p><span class="material-symbols-outlined">local_mall</span>Savat</p>
+            </div>
+        </nav>
+        <nav class="media-navbar">
+            <div class="first-display">
+                <button  onclick="ochishSidebar()"class="extra-button"><span class="material-symbols-outlined">density_medium</span></button>
+                <div id="sidebar" class="sidebar">
+                <button class="close-btn" onclick="yopishSidebar()">✖</button>
+
+                <a href="./index.html">Bosh sahifa</a>
+                <a href="">Katalog</a>
+                <a href="">Savat</a>
+                <a href="">Saralangan</a>
+                <a href="">Kabinet</a>
+                </div>
+                <img src="./rasmlar/Link → SVG.png" alt="">
+                
+                <button class="media-download">Yuklab olish</button>
+                
+            </div>
+            <div class="second-display"><p>Toshkent</p><p>yetkazib beriladigan shahar</p></div>
+        </nav>
+        <nav class="extra2-navbar">
+            <p>Smartfon</p>
+            <p>Mebel</p>
+            <p>Computer</p>
+            <p>Sport</p>
+        </nav>
+        <div class="big-banner">
+            <img class="image" src="./rasmlar/div.banner-wrapper.png" alt="">
+        </div>
+        <nav class="extra2-navbar navbar22">
+            <p>Smartfon</p>
+            <p>Mebel</p>
+            <p>Computer</p>
+            <p>Sport</p>
+        </nav>
+        <div class="cards">
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d490optsp2tr82i3mgp0/original.jpg" alt="">
+                <p class="skidkanarx"><b>192 280</b></p>
+                <p class="aslnarx">209 000</p>
+                <p class="muddat"><mark>14 804 so'm/oyiga</mark></p>
+                <p class="yozuv">Sport mahsuloti boks perchatka</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d4r9at3s2taeh327588g/original.jpg" alt="">
+                <p class="skidkanarx"><b>20 240</b></p>
+                <p class="aslnarx">22 000</p>
+                <p class="muddat"><mark>7 333 so'm/oyiga</mark></p>
+                <p class="yozuv">Sport mahsuloti Venum boks kapasi, tish va og'iz himoyasi</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d6ndsra1146th72tus6g/original.jpg" alt="">
+                <p class="skidkanarx"><b>161 100</b></p>
+                <p class="aslnarx">179 000</p>
+                <p class="muddat"><mark>59 666 so'm/oyiga</mark></p>
+                <p class="yozuv">Sport mahsuloti Futbol topi - 5 o'lchamli </p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d76h94a1146ojv9avidg/original.jpg" alt="">
+                <p class="skidkanarx"><b>71 100</b></p>
+                <p class="aslnarx">79 000</p>
+                <p class="muddat"><mark>26 333 so'm/oyiga</mark></p>
+                <p class="yozuv">Sport mahsuloti Retro futbol formasi</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/cvbhfr5pb7f9qcnhu0n0/original.jpg" alt="">
+                <p class="skidkanarx"><b>152 100</b></p>
+                <p class="aslnarx">169 000</p>
+                <p class="muddat"><mark>56 333 so'm/oyiga</mark></p>
+                <p class="yozuv">5 o'lchamli futbol to'pi</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d4intfmj76oneqamj3rg/original.jpg" alt="">
+                <p class="skidkanarx"><b>1 489 590</b></p>
+                <p class="aslnarx">1 519 990</p>
+                <p class="muddat"><mark>506 663 so'm/oyiga</mark></p>
+                <p class="yozuv">Mebel, Ovqatlanish to'plami AIKO Premyera, stol</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d7jhctk3obpkks1184m0/original.jpg" alt="">
+                <p class="skidkanarx"><b>2 177 990</b></p>
+                <p class="aslnarx">2 199 990</p>
+                <p class="muddat"><mark>733 330 so'm/oyiga</mark></p>
+                <p class="yozuv">Mebel , AIKO Breeze divan ochiladigan</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d77qddrsv8vlb6mlihb0/original.jpg" alt="">
+                <p class="skidkanarx"><b>4 455 000</b></p>
+                <p class="aslnarx">4 500 000</p>
+                <p class="muddat"><mark>1 500 000 so'm/oyiga</mark></p>
+                <p class="yozuv">Mebel Yumshoq karkassiz burchak divan</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d79ngsc3obpufnh9opb0/original.jpg" alt="">
+                <p class="skidkanarx"><b>195 020</b></p>
+                <p class="aslnarx">199 000</p>
+                <p class="muddat"><mark>66 333 so'm/oyiga</mark></p>
+                <p class="yozuv">Mebel Stol stul to'plami, zamonaviy oshxona stoli</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d79mo4i1146ojv9c9ah0/original.jpg" alt="">
+                <p class="skidkanarx"><b>440 020</b></p>
+                <p class="aslnarx">449 000</p>
+                <p class="muddat"><mark>149 666 so'm/oyiga</mark></p>
+                <p class="yozuv">Mebel Zamonaviy stol-stullar to'plami</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d77k3as3obpufnh8uhf0/original.jpg" alt="">
+                <p class="skidkanarx"><b>1 593 900</b></p>
+                <p class="aslnarx">1 610 000</p>
+                <p class="muddat"><mark>536 666 so'm/oyiga</mark></p>
+                <p class="yozuv">Smartfon S26 Ultra T666 smartfoni, 8 GB</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d3d55v52lln30qq46600/original.jpg" alt="">
+                <p class="skidkanarx"><b>18 271 440</b></p>
+                <p class="aslnarx">18 456 000</p>
+                <p class="muddat"><mark>6 152 000 so'm/oyiga</mark></p>
+                <p class="yozuv">Smartfon IPhone 17 Pro/Pro Max</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/cruoohs0u44g6joq75ug/original.jpg" alt="">
+                <p class="skidkanarx"><b>17 714 070</b></p>
+                <p class="aslnarx">17 893 000</p>
+                <p class="muddat"><mark>5 964 333 so'm/oyiga</mark></p>
+                <p class="yozuv">Smartfon, IPhone 15 Pro/Max</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d4k3036j76oneqan556g/original.jpg" alt="">
+                <p class="skidkanarx"><b>4 899 020</b></p>
+                <p class="aslnarx">4 999 000</p>
+                <p class="muddat"><mark>1 666 333so'm/oyiga</mark></p>
+                <p class="yozuv">smartfon Apple iPhone 13/13 Pro</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d6h928q1146jevjrka50/original.jpg" alt="">
+                <p class="skidkanarx"><b>16 520 130</b></p>
+                <p class="aslnarx">16 687 000</p>
+                <p class="muddat"><mark>5 562 333 so'm/oyiga</mark></p>
+                <p class="yozuv">Smartfon Samsung Galaxy S26 Ultra 6,9</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d7pdvja1146tv06s85eg/original.jpg" alt="">
+                <p class="skidkanarx"><b>12 125 000</b></p>
+                <p class="aslnarx">12 500 000</p>
+                <p class="muddat"><mark>4 166 666 so'm/oyiga</mark></p>
+                <p class="yozuv">oyin tizimli bloki, kuchli computer</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d64up5njuco489d94u2g/original.jpg" alt="">
+                <p class="skidkanarx"><b>329 800</b></p>
+                <p class="aslnarx">340 000</p>
+                <p class="muddat"><mark>113 333 so'm/oyiga</mark></p>
+                <p class="yozuv">Computer sichqonchasi Attack Shark</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d5acl03s2tab83s99akg/original.jpg" alt="">
+                <p class="skidkanarx"><b>249 480</b></p>
+                <p class="aslnarx">252 000</p>
+                <p class="muddat"><mark>84 000 so'm/oyiga</mark></p>
+                <p class="yozuv">computer kibersport klaviaturalari ZIFRIEND</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d6ttiei1146ojv97oksg/original.jpg" alt="">
+                <p class="skidkanarx"><b>85 360</b></p>
+                <p class="aslnarx">88 000</p>
+                <p class="muddat"><mark>29 333 so'm/oyiga</mark></p>
+                <p class="yozuv">Computer Sichqoncha uchun gilamcha</p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+            <div class="card">
+                <img class="iimg" src="https://images.uzum.uz/d6vpbek3obpjedc39ivg/original.jpg" alt="">
+                <p class="skidkanarx"><b>2 147 180</b></p>
+                <p class="aslnarx">2 147 180</p>
+                <p class="muddat"><mark>400 000 so'm/oyiga</mark></p>
+                <p class="yozuv">Computer Premier 32PRM240LEDMC </p>
+                <p class="sharh">4.9(365sharhlar)</p>
+                <button class="butt"><span class="material-symbols-outlined">
+                    shopping_bag
+                    </span>Ertaga</button>
+            </div>
+        </div>
+    </section>
+    <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    width: 100%;
+    margin: auto;
+    max-width: 1400px;
+    background-color: #FFFFFF;
+}
+.extra-navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+    background-color: #F2F4F7;
+    text-align: center;
+}
+
+.extra-navbar .about-navbar,.about2-navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.extra-navbar .p-black{
+    color: black;
+    cursor: pointer;
+    text-align: center;
+}
+.extra-navbar .p-blueviolet{
+    color: blueviolet;
+    cursor: pointer;
+}
+.extra-navbar .p-grey{
+    color: grey;
+    cursor: pointer;
+}
+.main-navbar{
+    margin-top: 10px;
+    height: 100px;
+    padding: 10px 0;
+}
+.main-navbar div{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+.main-navbar img{
+    width: 250px;
+}
+.search-input{
+    width: 500px;
+    border: solid 1px #F2F4F7;
+    
+}
+.search-input input{
+    border: none;
+    width: 450px;
+    font-size: 20px;
+    padding-left: 10px;
+    outline: none;
+}
+.search-input button{
+    border: none;
+    width: 50px;
+    cursor: pointer;
+}
+
+.main-navbar div p{
+    
+    display: flex;
+    font-size: 20px;
+}
+
+.category{
+    background-color: rgba(137, 43, 226, 0.51);
+    color: blueviolet;
+    border: none;
+    border-radius: 5px;
+    
+    text-align: center;
+    font-size: 20px;
+    padding: 0 10px;
+}
+
+.media-navbar{
+    display: none;
+    
+}
+
+.extra2-navbar{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    font-size: 20px;
+    
+}
+.big-banner img{
+    margin: auto;
+    display: block;
+    margin-top: 10px;
+}
+.navbar22 p{
+    margin-top: 10px;
+    border-radius: 5px;
+    padding: 15px 40px;
+    background-color: #F2F4F7;
+}
+
+@media(max-width:576px){
+    .extra-navbar{
+        display: none;
+    }
+    .main-navbar{
+        display: none;
+    }
+    .media-navbar{
+        display: block;
+        margin: 0px 10px;
+        width: 100%;
+        max-width: 768px;
+    }
+    .first-display,.second-display{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        
+    }
+    .extra-button{
+        border: none;
+        background-color: white;
+        color: blueviolet;
+    }
+    .media-navbar .media-download{
+        background-color: blueviolet;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        margin-left: 90px;
+    }
+    .image{
+        width: 400px;
+    }
+
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.card{
+    width: 250px;
+    background-color: white;
+    border-radius: 30px;
+    margin-top: 25px;
+}
+.iimg{
+    width: 250px;
+    border-radius: 30px;
+    position: relative;
+}
+.skidkanarx{
+    color: blueviolet;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.aslnarx{
+    color: grey;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.muddat{
+    margin-top: 21px;
+    margin-left: 10px;
+    font-size: 12px;
+}
+.yozuv{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 17px;
+    width: 200px;
+}
+.sharh{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 12px;
+    color: grey;
+}
+.butt{
+    margin-top: 20px;
+    margin-left: 10px;
+    width: 230px;
+    height: 40px;
+    font-size: 30px;
+    border: none;
+    background-color: blueviolet;
+    color: white;
+    margin-bottom: 20px;
+    border-radius: 7px;
+}
+.iimg:hover{
+    border-radius: 30px 30px 0 0;
+    
+}
+
+.buttt{
+    border: none;
+    background-color: white;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -280px;
+  width: 280px;
+  height: 100%;
+  background: #F2F4F7;
+  padding: 20px;
+  transition: 0.3s;
+  z-index: 1000;
+}
+
+.sidebar a {
+  display: block;
+  color: blueviolet;
+  text-decoration: none;
+  padding: 12px 0;
+  font-size: 18px;
+}
+
+.close-btn {
+    background: blueviolet;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.sidebar-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1100;
+}
